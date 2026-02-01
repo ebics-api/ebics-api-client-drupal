@@ -1,0 +1,7 @@
+ebics_api.settings:
+  path: '/admin/config/ebics-api'
+  defaults:
+    _controller: '\Drupal\ebics_api\Controller\EbicsApiConfigController::settings'
+    _title: 'EBICS API Settings'
+  requirements:
+    _permission: 'administer site configuration'

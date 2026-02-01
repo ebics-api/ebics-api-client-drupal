@@ -1,0 +1,6 @@
+ebics_api.config_settings:
+  title: 'EBICS API Settings'
+  description: 'Configure EBICS API connections.'
+  parent: system.admin_config_services
+  route_name: ebics_api.settings
+  weight: 100
