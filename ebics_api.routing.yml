@@ -14,3 +14,11 @@ ebics_api.connections:
   requirements:
     _permission: 'administer site configuration'
 
+ebics_api.logs:
+  path: '/admin/config/ebics-api/logs'
+  defaults:
+    _controller: '\Drupal\ebics_api\Controller\EbicsApiLogsController::build'
+    _title: 'EBICS API Logs'
+  requirements:
+    _permission: 'administer site configuration'
+

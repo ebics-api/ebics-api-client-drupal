@@ -26,7 +26,7 @@ class EbicsApiConnectionsController extends ControllerBase
   public function build()
   {
     try {
-      $connections = $this->clientService->api()->connectionList();
+      $connections = $this->clientService->api()->connectionList()->body;
 
       $header = [
         'id' => $this->t('ID'),
