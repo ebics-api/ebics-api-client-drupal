@@ -1,0 +1,8 @@
+services:
+  ebics_api.client_factory:
+    class: Drupal\ebics_api\Service\EbicsApiClientFactory
+    arguments: ['@config.factory']
+
+  ebics_api.client:
+    class: Drupal\ebics_api\Service\EbicsApiClientService
+    factory: ['@ebics_api.client_factory', 'create']
