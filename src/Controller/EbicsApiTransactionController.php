@@ -4,12 +4,12 @@ namespace Drupal\ebics_api\Controller;
 
 use Drupal\Core\Controller\ControllerBase;
 
-class EbicsApiConfigController extends ControllerBase
+class EbicsApiTransactionController extends ControllerBase
 {
 
-  public function settings()
+  public function form()
   {
-    $form = \Drupal::formBuilder()->getForm('\Drupal\ebics_api\Form\EbicsApiSettingsForm');
+    $form = \Drupal::formBuilder()->getForm('\Drupal\ebics_api\Form\EbicsApiTransactionForm');
     return $form;
   }
 }

@@ -10,6 +10,12 @@ ebics_api.connections_tab:
   base_route: ebics_api.settings
   weight: 1
 
+ebics_api.transaction_tab:
+  route_name: ebics_api.transaction
+  title: 'Transaction'
+  base_route: ebics_api.settings
+  weight: 2
+
 ebics_api.logs_tab:
   route_name: ebics_api.logs
   title: 'Logs'
