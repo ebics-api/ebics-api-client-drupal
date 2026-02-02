@@ -4,12 +4,19 @@ namespace Drupal\ebics_api\Controller;
 
 use Drupal\Core\Controller\ControllerBase;
 
-class EbicsApiTransactionController extends ControllerBase
-{
+/**
+ * Provides a route response for the EBICS transaction form.
+ */
+class EbicsApiTransactionController extends ControllerBase {
 
-  public function form()
-  {
-    $form = \Drupal::formBuilder()->getForm('\Drupal\ebics_api\Form\EbicsApiTransactionForm');
-    return $form;
+  /**
+   * Returns the EBICS transaction form.
+   *
+   * @return array
+   * The render array for the transaction form.
+   */
+  public function form(): array {
+    return $this->formBuilder()->getForm('\Drupal\ebics_api\Form\EbicsApiTransactionForm');
   }
+
 }

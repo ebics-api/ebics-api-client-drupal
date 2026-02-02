@@ -2,29 +2,48 @@
 
 namespace Drupal\ebics_api\Controller;
 
-use Symfony\Component\DependencyInjection\ContainerInterface;
 use Drupal\Core\Controller\ControllerBase;
 use Drupal\ebics_api\Service\EbicsApiClientService;
+use Symfony\Component\DependencyInjection\ContainerInterface;
 
-class EbicsApiConnectionsController extends ControllerBase
-{
+/**
+ * Provides a list of EBICS connections.
+ */
+class EbicsApiConnectionsController extends ControllerBase {
 
+  /**
+   * The EBICS API client service.
+   *
+   * @var \Drupal\ebics_api\Service\EbicsApiClientService
+   */
   protected EbicsApiClientService $clientService;
 
-  public function __construct(EbicsApiClientService $clientService)
-  {
-    $this->clientService = $clientService;
+  /**
+   * Constructs an EbicsApiConnectionsController object.
+   *
+   * @param \Drupal\ebics_api\Service\EbicsApiClientService $client_service
+   * The EBICS API client service.
+   */
+  public function __construct(EbicsApiClientService $client_service) {
+    $this->clientService = $client_service;
   }
 
-  public static function create(ContainerInterface $container)
-  {
+  /**
+   * {@inheritdoc}
+   */
+  public static function create(ContainerInterface $container) {
     return new static(
       $container->get('ebics_api.client')
     );
   }
 
-  public function build()
-  {
+  /**
+   * Builds the connections table.
+   *
+   * @return array
+   * A render array representing the connections table.
+   */
+  public function build(): array {
     try {
       $connections = $this->clientService->api()->connectionList()->body;
 
@@ -53,8 +72,9 @@ class EbicsApiConnectionsController extends ControllerBase
         '#rows' => $rows,
         '#empty' => $this->t('No connections found.'),
       ];
-    } catch (\Exception $e) {
-      \Drupal::messenger()->addError($this->t('Unexpected error: @message', [
+    }
+    catch (\Exception $e) {
+      $this->messenger()->addError($this->t('Unexpected error: @message', [
         '@message' => $e->getMessage(),
       ]));
 
@@ -64,4 +84,5 @@ class EbicsApiConnectionsController extends ControllerBase
       ];
     }
   }
+
 }

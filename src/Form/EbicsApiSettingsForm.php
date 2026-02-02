@@ -5,30 +5,29 @@ namespace Drupal\ebics_api\Form;
 use Drupal\Core\Form\ConfigFormBase;
 use Drupal\Core\Form\FormStateInterface;
 
-class EbicsApiSettingsForm extends ConfigFormBase
-{
+/**
+ * Provides a configuration form for EBICS API settings.
+ */
+class EbicsApiSettingsForm extends ConfigFormBase {
 
   /**
    * {@inheritdoc}
    */
-  protected function getEditableConfigNames()
-  {
+  protected function getEditableConfigNames(): array {
     return ['ebics_api.settings'];
   }
 
   /**
    * {@inheritdoc}
    */
-  public function getFormId()
-  {
+  public function getFormId(): string {
     return 'ebics_api_settings_form';
   }
 
   /**
    * {@inheritdoc}
    */
-  public function buildForm(array $form, FormStateInterface $form_state)
-  {
+  public function buildForm(array $form, FormStateInterface $form_state) {
     $config = $this->config('ebics_api.settings');
 
     $form['api_host'] = [
@@ -53,8 +52,7 @@ class EbicsApiSettingsForm extends ConfigFormBase
   /**
    * {@inheritdoc}
    */
-  public function submitForm(array &$form, FormStateInterface $form_state)
-  {
+  public function submitForm(array &$form, FormStateInterface $form_state) {
     $this->config('ebics_api.settings')
       ->set('api_host', rtrim($form_state->getValue('api_host'), '/'))
       ->set('api_key', $form_state->getValue('api_key'))

@@ -1,17 +1,29 @@
 # EBICS API
 
-Sandbox https://www.drupal.org/sandbox/parashutiki/3570887
+The EBICS API module provides a wrapper and user interface for the EBICS API
+service, allowing Drupal to facilitate secure electronic bank transmissions.
 
-# Installation
+* **Sandbox:** [https://www.drupal.org/sandbox/parashutiki/3570887](https://www.drupal.org/sandbox/parashutiki/3570887)
 
-Add Composer dependency manually using the command:
-`composer require ebics-api/ebics-api-client-php:^1`
+---
 
-# Setup
+## Features
 
-Configure API Host and API Key in the module settings.
+* **Centralized Configuration:** Manage your EBICS API Host and Credentials in
+  one place.
+* **Connection Management:** View and monitor EBICS connections directly within
+  the Drupal admin interface.
+* **Transaction Support:** Integrated form for handling EBICS uploads and
+  downloads.
+* **Access Logs:** View paginated API logs to monitor communication between
+  Drupal and the EBICS service.
 
-# Usage
+---
 
-- Manage connections
-- Use other methods provided by the library to configure uploads and downloads via the EBICS API service
+## Installation
+
+This module requires an external PHP library to function. Install it via
+Composer:
+
+```bash
+composer require ebics-api/ebics-api-client-php:^1

@@ -4,12 +4,19 @@ namespace Drupal\ebics_api\Controller;
 
 use Drupal\Core\Controller\ControllerBase;
 
-class EbicsApiConfigController extends ControllerBase
-{
+/**
+ * Provides route responses for EBICS API configuration.
+ */
+class EbicsApiConfigController extends ControllerBase {
 
-  public function settings()
-  {
-    $form = \Drupal::formBuilder()->getForm('\Drupal\ebics_api\Form\EbicsApiSettingsForm');
-    return $form;
+  /**
+   * Returns the EBICS API settings form.
+   *
+   * @return array
+   * The render array for the settings form.
+   */
+  public function settings(): array {
+    return $this->formBuilder()->getForm('\Drupal\ebics_api\Form\EbicsApiSettingsForm');
   }
+
 }
