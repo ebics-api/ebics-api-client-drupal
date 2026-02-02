@@ -1,0 +1,11 @@
+ebics_api.settings_tab:
+  route_name: ebics_api.settings
+  title: 'Settings'
+  base_route: ebics_api.settings
+  weight: 0
+
+ebics_api.connections_tab:
+  route_name: ebics_api.connections
+  title: 'Connections'
+  base_route: ebics_api.settings
+  weight: 10

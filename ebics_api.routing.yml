@@ -5,3 +5,12 @@ ebics_api.settings:
     _title: 'EBICS API Settings'
   requirements:
     _permission: 'administer site configuration'
+
+ebics_api.connections:
+  path: '/admin/config/ebics-api/connections'
+  defaults:
+    _controller: '\Drupal\ebics_api\Controller\EbicsApiConnectionsController::build'
+    _title: 'EBICS API Connections'
+  requirements:
+    _permission: 'administer site configuration'
+

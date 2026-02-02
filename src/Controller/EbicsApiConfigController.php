@@ -3,8 +3,6 @@
 namespace Drupal\ebics_api\Controller;
 
 use Drupal\Core\Controller\ControllerBase;
-use Drupal\Core\Form\FormStateInterface;
-use Drupal\Core\Form\ConfigFormBase;
 
 class EbicsApiConfigController extends ControllerBase {
 
