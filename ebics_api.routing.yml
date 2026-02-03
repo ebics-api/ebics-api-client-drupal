@@ -18,7 +18,7 @@ ebics_api.transaction:
   path: '/admin/config/ebics-api/transaction'
   defaults:
     _controller: '\Drupal\ebics_api\Controller\EbicsApiTransactionController::form'
-    _title: 'EBICS API Logs'
+    _title: 'EBICS API Transaction'
   requirements:
     _permission: 'administer site configuration'
 
