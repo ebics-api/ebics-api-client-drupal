@@ -1,9 +1,8 @@
-name: EBICS API
+name: 'EBICS API'
 type: module
-description: 'EBICS API provides a Drupal-friendly interface to an EBICS API microservice, enabling secure communication with banks via a simple REST API.'
-package: Other
-version: 1.0.x
-core: 8.x
+description: 'Provides a Drupal-friendly interface to an EBICS API microservice for secure bank communication.'
+package: 'Finance'
 core_version_requirement: ^10 || ^11
+configure: ebics_api.settings
 dependencies:
   - drupal:system
