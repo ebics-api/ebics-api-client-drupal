@@ -3,7 +3,7 @@
 The EBICS API module provides a wrapper and user interface for the EBICS API
 service, allowing Drupal to facilitate secure electronic bank transmissions.
 
-* **Sandbox:** [https://www.drupal.org/sandbox/parashutiki/3570887](https://www.drupal.org/sandbox/parashutiki/3570887)
+* **Sandbox:** [https://www.drupal.org/project/ebics_api](https://www.drupal.org/project/ebics_api)
 
 ---
 
